@@ -1,0 +1,53 @@
+# Wallpapers / large files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+wallpapers/
+Pictures/
+
+# Cache / state
+*.cache
+*.log
+__pycache__/
+*.pyc
+
+# Browser configs (huge, user-specific)
+home/.config/BetterDiscord/
+home/.config/Vencord/
+home/.config/Equicord/
+home/.config/legcord/
+home/.config/equibop/
+home/.config/mozilla/
+home/.config/falkon/
+home/.config/Code*/
+home/.config/VSCodium/
+home/.config/spotify/
+home/.config/spicetify/
+home/.config/libreoffice/
+home/.config/Todoist/
+home/.config/Thunar/
+home/.config/zed/
+home/.config/zen/
+home/.config/xfce4/
+home/.config/btop/
+home/.config/nvtop/
+home/.config/fastfetch/
+home/.config/gtk-3.0/
+home/.config/gtk-4.0/
+
+# Config store / dconf
+home/.config/configstore/
+home/.config/dconf/
+
+# OpenCode
+home/.config/opencode/
+
+# .local state
+*.desktop
+mimeapps.list
+user-dirs.dirs
+
+# Current wallpaper symlink
+current_wallpaper

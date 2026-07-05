@@ -1,0 +1,45 @@
+╔══════════════════════════════════════════════════╗
+║              HYPRLAND SHORTCUTS                  ║
+╚══════════════════════════════════════════════════╝
+
+CORE
+  SUPER + Return         → Terminal (kitty)
+  SUPER + Shift + Return → Floating terminal
+  SUPER + Q              → Close window
+  SUPER + E              → File manager (nautilus)
+  SUPER + Space          → Toggle float
+  SUPER + D              → App launcher (rofi)
+  SUPER + P              → Toggle pseudo-tile
+  SUPER + R              → Restart waybar
+  SUPER + B              → Open browser
+  SUPER + L              → Lock screen
+  SUPER + Shift + F      → Toggle fullscreen
+  SUPER + Shift + S      → Screenshot
+  ALT + T                → Floating clock
+  ALT + M                → HyprMod settings
+  SUPER + W              → Wallpaper picker
+  SUPER + Shift + Q      → Kill active process
+  SUPER + C              → Color picker
+  SUPER + Ctrl + B       → Switch waybar style
+  SUPER + Alt + B        → Switch waybar layout
+  SUPER + H              → Toggle waybar
+  SUPER + Shift + E      → Yazi file manager
+  Ctrl + Alt + Delete    → Exit Hyprland
+
+FOCUS
+  SUPER + ←/→/↑/↓        → Move focus
+  SUPER + mouse_down     → Next workspace
+  SUPER + mouse_up       → Previous workspace
+
+WINDOWS
+  SUPER + Ctrl + ←/→/↑/↓ → Move window
+  SUPER + Shift + ←/→/↑/↓→ Resize window
+  SUPER + 0-9            → Switch workspace 1-10
+  SUPER + Shift + 0-9    → Move window to ws 1-10
+  SUPER + mouse:272      → Drag window (mouse)
+  SUPER + mouse:273      → Resize window (mouse)
+
+MEDIA
+  Volume keys            → Volume up/down/mute
+  Brightness keys        → Brightness up/down
+  Media keys             → Play/Pause/Next/Prev

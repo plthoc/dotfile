@@ -1,0 +1,16 @@
+{
+    "appearance": {
+        "transparency": {
+            "enabled": false
+        }
+    },
+    "background": {
+        "wallpaperEnabled": true
+    },
+    "services": {
+        "audioIncrement": 0.05,
+        "maxVolume": 1,
+        "useFahrenheit": false,
+        "useTwelveHourClock": false
+    }
+}
