@@ -8,14 +8,14 @@ Fresh Arch Linux install? Run this:
 
 ```bash
 sudo pacman -S --noconfirm git
-git clone https://github.com/plthoc/dotfiles.git ~/dotfiles
+git clone https://github.com/plthoc/dotfile.git ~/dotfiles
 cd ~/dotfiles && ./install.sh
 ```
 
 Or one-liner:
 
 ```bash
-bash <(curl -s https://raw.githubusercontent.com/plthoc/dotfiles/main/install.sh)
+bash <(curl -s https://raw.githubusercontent.com/plthoc/dotfile/main/install.sh)
 ```
 
 **What it does:**
